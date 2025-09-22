@@ -6,9 +6,24 @@ using namespace std;
 Bankomat::Bankomat(int identNumber, int summNow, int maxInDay, int minInDay)
 {
     this->identNumber = identNumber;
-    this->summNow = summNow;
-    this->maxInDay = maxInDay;
-    this->minInDay = minInDay;
+    if (summNow < 0) {
+        this->summNow = 10000;
+    }
+    else {
+        this->summNow = summNow;
+    }
+    if (minInDay < 10) {
+        this->minInDay = 10;
+    }
+    else {
+        this->minInDay = minInDay;
+    }
+    if (maxInDay > summNow) {
+        this->maxInDay = this->summNow;
+    }
+    else {
+        this->maxInDay = maxInDay;
+    }
 }
 Bankomat::Bankomat()
 {
@@ -21,15 +36,31 @@ Bankomat::Bankomat(int identNumber, int summNow, int maxInDay)
 {
     minInDay = 10;
     this->identNumber = identNumber;
-    this->summNow = summNow;
-    this->maxInDay = maxInDay;
+    if (summNow < 0) {
+        this->summNow = 10000;
+    }
+    else {
+        this->summNow = summNow;
+    }
+    if (maxInDay > summNow) {
+        this->maxInDay = this->summNow;
+    }
+    else {
+        this->maxInDay = maxInDay;
+    }
 }
 Bankomat::Bankomat(int identNumber, int summNow)
 {
     this->identNumber = identNumber;
-    this->summNow = summNow;
+    if (summNow < 0) {
+        this->summNow = 10000;
+    }
+    else {
+        this->summNow = summNow;
+    }
+
     minInDay = 10;
-    maxInDay = summNow;
+    maxInDay = this->summNow;
 }
 Bankomat Bankomat::init(int identNumber, int moneyNow, int min, int max)
 {

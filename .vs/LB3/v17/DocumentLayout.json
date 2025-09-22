@@ -21,9 +21,22 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 72,
-          "SelectedChildIndex": 2,
+          "DockedHeight": 429,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Handler.cpp",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB3\\LB3\\Handler.cpp",
+              "RelativeDocumentMoniker": "LB3\\Handler.cpp",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB3\\LB3\\Handler.cpp",
+              "RelativeToolTip": "LB3\\Handler.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-22T05:36:13.977Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -32,7 +45,7 @@
               "RelativeDocumentMoniker": "LB3\\Bankomat.cpp",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB3\\LB3\\Bankomat.cpp",
               "RelativeToolTip": "LB3\\Bankomat.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-22T05:37:04.078Z",
               "EditorCaption": ""
@@ -51,26 +64,13 @@
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Handler.cpp",
-              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB3\\LB3\\Handler.cpp",
-              "RelativeDocumentMoniker": "LB3\\Handler.cpp",
-              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB3\\LB3\\Handler.cpp",
-              "RelativeToolTip": "LB3\\Handler.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-22T05:36:13.977Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             }
           ]
         },
         {
-          "DockedHeight": 19,
+          "DockedHeight": 72,
           "SelectedChildIndex": -1,
           "Children": [
             {
