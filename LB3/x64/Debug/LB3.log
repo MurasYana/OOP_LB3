@@ -1,0 +1,17 @@
+﻿  Bankomat.cpp
+D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.h(18,2): error C2535: Bankomat::Bankomat(int,int,int): функция-член уже определена или объявлена
+  (компиляция исходного файла "Bankomat.cpp")
+      D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.h(15,2):
+       см. объявление "Bankomat::Bankomat"
+  
+D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.cpp(27,11): error C2084: функция "Bankomat::Bankomat(int,int,int)" уже имеет текст реализации
+      D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.cpp(20,11):
+      см. предыдущее определение "Bankomat::Bankomat"
+  
+  Handler.cpp
+D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.h(18,2): error C2535: Bankomat::Bankomat(int,int,int): функция-член уже определена или объявлена
+  (компиляция исходного файла "Handler.cpp")
+      D:\Навчання\ООП\Лаби код\LB3\LB3\Bankomat.h(15,2):
+       см. объявление "Bankomat::Bankomat"
+  
+  Создание кода...
